@@ -1,0 +1,471 @@
+================================================================================
+                    AUTOMATE — BILLING & INVENTORY SOFTWARE
+                         Complete Feature Documentation
+================================================================================
+
+ABOUT AUTOMATE
+--------------
+Automate is a desktop billing, inventory and GST software built for
+pharmacies and medical stores. It handles medicine billing with batch and
+expiry tracking, purchase and inventory management, customer/supplier credit,
+GST-compliant reporting, automatic backups, and one-tap invoice delivery over
+WhatsApp and SMS.
+
+Screenshots referenced below are in the accompanying "screenshots" folder —
+each filename is noted next to its feature.
+
+
+================================================================================
+1. DASHBOARD
+   Screenshot: dashboard.png
+================================================================================
+Everything that matters is visible the moment Automate opens.
+
+Features:
+  - Live stat cards: Low Stock Items, Out of Stock, Damaged Stock, Today's
+    Sales — updated in real time.
+  - Sales trend chart with 7D / 15D / 1M / 3M quick ranges plus a custom
+    from-to date picker.
+  - Dead Stock panel — shows items with zero recent sales and the total
+    value tied up in them, for a chosen date range.
+  - Expiring Medicines panel — separate counters for medicines already
+    EXPIRED and those EXPIRING within 30 days.
+  - Quick Actions panel — one-click shortcuts to New Quotation, New Order,
+    Price List, Add Product, Add Supplier, Payments Out.
+
+Step by step (reading the dashboard):
+  1. Open Automate — the Dashboard loads automatically.
+  2. Check the four stat cards at the top for anything needing attention
+     (low stock, out of stock, damaged stock).
+  3. Use the Sales panel's date-range buttons (or type a custom range and
+     press Go) to review sales trends.
+  4. Click "Click to view full list" under Dead Stock or Expiring Medicines
+     to drill into the underlying items.
+  5. Use a Quick Action button to jump straight into a common task.
+
+
+================================================================================
+2. BILLING (POINT OF SALE)
+   Screenshot: billing.png
+================================================================================
+The core billing screen — fast, keyboard-first medicine billing.
+
+Features:
+  - Product search auto-fills MRP, batch number, expiry date and GST from
+    inventory (FEFO — First-Expiry-First-Out — product ordering).
+  - Bills by strip or by loose piece for medicines with a strip count.
+  - Live Bill Summary: item count, subtotal, discount, taxable amount,
+    CGST/SGST split, grand total, round-off and payable amount.
+  - Per-invoice discount field in addition to per-item discounts.
+  - Customer fields: name, mobile, address, state, and an optional Doctor
+    name field for prescription-linked sales.
+  - Selected Item Details panel shows GST%, stock available (in strips and
+    pieces), batch number, expiry and MRP for the highlighted cart line.
+  - Quick Tools: Price Check, Stock Check, Hold Invoice, Recent Invoices.
+  - One-tap invoice delivery: Print, Save, WhatsApp and SMS — each with a
+    dedicated function-key shortcut.
+  - WhatsApp/SMS sends automatically attach the invoice PDF together with a
+    customisable "thank you + invoice total" message — no manual typing
+    needed at send time.
+
+Keyboard shortcuts on the Billing screen:
+  Ctrl+P        Save & Print
+  Ctrl+S        Save Invoice
+  F3            Save Invoice
+  F4            Send via WhatsApp (auto-attaches PDF + message)
+  F5            Send via SMS
+  F6            Hold Invoice
+  F7            Recent Invoices
+  F12           Clear All (current cart)
+
+Step by step (billing a sale):
+  1. From the sidebar, press F1 or click "Billing" to open the billing
+     screen.
+  2. Enter the customer's name and mobile number (or leave blank for a
+     walk-in sale).
+  3. Type into "Search product by name…" and select the medicine — batch,
+     expiry, MRP and GST fill in automatically.
+  4. Enter the quantity (strips or pieces) and click "+ Add Item" (or press
+     Enter).
+  5. Repeat for each item in the sale.
+  6. Apply a per-item discount (Disc %) or an overall Invoice Discount if
+     needed.
+  7. Review the Grand Total / Payable Amount in the Bill Summary panel.
+  8. Choose how to close the sale:
+       - Ctrl+P  → Save & Print the invoice
+       - Ctrl+S / F3 → Save without printing
+       - F4      → Save & send the invoice PDF on WhatsApp automatically,
+                    with a thank-you message and the total amount included
+       - F5      → Save & send a text message with the invoice total via SMS
+  9. Press F12 to clear the cart and start the next bill.
+
+
+================================================================================
+3. INVENTORY
+   Screenshot: inventory.png
+================================================================================
+Stock tracked by batch and expiry, not just a single running total.
+
+Features:
+  - Per-product table: Category, Batch No., Brand, Unit, Cost, GST %,
+    Stock, HSN code, Net Rate (cost + GST, auto-calculated), Damaged units.
+  - Search across name, category, brand or HSN code.
+  - "Medicine Mode" banner clarifies that Batch No., MRP, Strip Count and
+    Expiry Date are tracked per product, and that "Strips" shown = full
+    strips + loose pieces.
+  - One-click "Export to Excel" for stock audits or accountant handoff.
+  - "+ Price List" button to generate a customer-facing price list.
+
+Step by step (checking / updating stock):
+  1. Open "Inventory" from the sidebar.
+  2. Use the search box to find a specific medicine by name, category,
+     brand or HSN code.
+  3. Review Stock, Net Rate and Damaged columns for that product.
+  4. Click "Export to Excel" to save the full stock list for reporting or
+     audit purposes.
+  5. New stock is added automatically whenever a Purchase Invoice is saved
+     (see section 4) — Inventory does not need to be edited by hand for
+     routine stock-ins.
+
+
+================================================================================
+4. PURCHASE (STOCK IN)
+   Screenshot: purchase.png
+================================================================================
+Recording a purchase updates cost price and stock for every line item
+instantly, and can carry the supplier's own invoice number and date.
+
+Features:
+  - Supplier selection (or "Cash / Unknown" for undocumented purchases).
+  - Custom "Invoice No." field — record the supplier's own bill number
+    alongside Automate's internal reference.
+  - "Date" field with a calendar picker — backdate a purchase entry to
+    match the supplier's paperwork exactly; it still lands correctly in
+    date-filtered reports.
+  - Per-item entry: Qty, Cost, Discount %, Expiry (MM/YYYY), Batch No., MRP.
+  - "Available stock" indicator for the selected product before adding.
+  - "Add Product" tab — register a brand-new product without leaving the
+    Purchase screen.
+  - "Import from Excel" tab — bulk-load a purchase invoice from a
+    spreadsheet instead of entering items one by one.
+  - Save (record only) or Save PDF (record + generate a printable purchase
+    invoice).
+
+Step by step (recording a purchase):
+  1. Open "Purchase" from the sidebar (or press F2).
+  2. Choose the Supplier from the dropdown.
+  3. Optionally enter the supplier's own Invoice No. and adjust the Date if
+     the purchase should be backdated.
+  4. Search for each product, enter Qty, Cost, Discount, Expiry, Batch No.
+     and MRP, then click "+ Add Item".
+  5. Repeat for every item on the supplier's bill.
+  6. Click "Save" to record the purchase (updates stock and cost price
+     immediately), or "Save PDF" to also generate a printable purchase
+     invoice.
+  7. For bulk purchases, use "Import from Excel" instead of manual entry.
+
+
+================================================================================
+5. CUSTOMERS
+   Screenshot: customers.png
+================================================================================
+A customer directory built for repeat pharmacy sales and GST-compliant
+billing.
+
+Features:
+  - Summary cards: Total Customers, States Covered, With Phone, GST
+    Registered.
+  - Quick add-customer form: Name, Address, Phone, GSTIN (optional), State.
+  - Searchable customer table with Edit, Cr. Note (credit note) and Delete
+    actions per row.
+  - Customer's State field feeds directly into CGST/SGST vs. IGST
+    calculation during billing.
+
+Step by step (adding a customer):
+  1. Open "Customer" from the sidebar.
+  2. Fill in Customer Name, Address and Phone (required); GSTIN is optional.
+  3. Select the customer's State.
+  4. Click "+ Add Customer".
+  5. Use the search box above the table to find any customer later, or use
+     Edit / Cr. Note / Del for record maintenance.
+
+
+================================================================================
+6. SUPPLIERS
+   Screenshot: suppliers.png
+================================================================================
+Every vendor you buy from, with GSTIN and dues tracked in one place.
+
+Features:
+  - Quick add-supplier form: Name, Address, Phone (optional), GSTIN
+    (optional).
+  - Supplier table feeds the Supplier dropdown on every Purchase Invoice.
+  - "Dr. Note" (debit note) action per supplier for purchase returns or
+    price corrections.
+
+Step by step (adding a supplier):
+  1. Open "Supplier" from the sidebar.
+  2. Fill in Supplier Name and Address (required); Phone and GSTIN are
+     optional.
+  3. Click "Add Supplier".
+  4. The new supplier is immediately available in the Purchase screen's
+     Supplier dropdown.
+
+
+================================================================================
+7. CREDIT BOOK (PAYMENTS IN)
+   Screenshot: payments_in.png
+================================================================================
+Customer-side ledger — balances, payment history and simple customer
+intelligence in one screen.
+
+Features:
+  - Customer Ledger table: Customer, Phone, Invoices, Balance, Status
+    (Settled / Due).
+  - Insight panels: Best Payment Frequency, Most Invoices, Star Customers.
+  - Search by customer name or phone number.
+
+Step by step:
+  1. Open "Payments In" (Credit Book) from the sidebar.
+  2. Use the search box to find a specific customer.
+  3. Check the Balance and Status columns to see who owes money.
+  4. Review the insight panels to identify your most reliable, highest-
+     volume customers.
+
+
+================================================================================
+8. PAYMENT OUT
+   Screenshot: payments_out.png
+================================================================================
+Supplier-side ledger — what you owe, to whom, and how reliably it gets paid.
+
+Features:
+  - Supplier Ledger table: Supplier, Phone, Invoices, Payable, Status.
+  - Insight panels: Most Paid Suppliers, Most Invoices Received, Most
+    Reliable Suppliers.
+  - Search by supplier name or phone number.
+
+Step by step:
+  1. Open "Payments Out" from the sidebar.
+  2. Use the search box to find a specific supplier.
+  3. Check the Payable and Status columns to see outstanding dues.
+  4. Use the insight panels when deciding which suppliers to prioritise
+     paying.
+
+
+================================================================================
+9. REPORTS
+   Screenshot: reports.png
+================================================================================
+Six report types in one screen, each with its own date filter and export.
+
+Report tabs:
+  - Sales Report      — invoice-wise Subtotal, Discount, Taxable and Grand
+                         Total, searchable by invoice or customer.
+  - Purchase Report    — the purchase-side equivalent of the Sales Report.
+  - Stock / FIFO Report — stock valuation using First-In-First-Out costing.
+  - GST Report         — consolidated GST figures for return filing.
+  - Credit Note Report — returns and adjustments issued to customers.
+  - Debit Note Report  — returns and adjustments issued to suppliers.
+
+Every report includes:
+  - A From/To date filter with Apply Filter and Clear.
+  - Summary cards (Invoices, Subtotal, Discount, Taxable, GST, Grand Total
+    on the Sales Report, for example).
+  - Export to PDF and Export to Excel buttons.
+
+Step by step:
+  1. Open "Reports" from the sidebar.
+  2. Choose the report tab you need (Sales, Purchase, Stock/FIFO, GST,
+     Credit Note or Debit Note).
+  3. Set the From/To date range and click "Apply Filter".
+  4. Review the summary cards and the detailed table below them.
+  5. Click "Export PDF" or "Export Excel" to save the report.
+
+
+================================================================================
+10. SALES INVOICES (INVOICE HISTORY)
+    Screenshot: invoices.png
+================================================================================
+Full sales history, searchable in seconds.
+
+Features:
+  - Table of every saved invoice: Invoice ID, Date, Customer, Total.
+  - Search across invoice number, customer name or date.
+  - "Edit" to reopen an invoice; "Delete" to remove one made in error.
+
+Step by step:
+  1. Open "Invoices" from the sidebar.
+  2. Use the search box to find an invoice by number, customer or date.
+  3. Click "Edit" to reopen and review/reprint it, or "Delete" to remove it
+     (with confirmation).
+
+
+================================================================================
+11. PROFIT ANALYSIS
+    Screenshot: profit.png
+================================================================================
+Real margin tracking — cost vs. selling price — not just revenue.
+
+Features:
+  - Four views: Invoice Wise, Day Wise, Week Wise, Month Wise.
+  - Date-range filter with Apply/Clear.
+  - Summary cards: Total Profit, Avg / Period, Best Period.
+  - Per-row detail: Invoice No., Date, Customer, Phone, Profit.
+  - "Export Excel" for accounting handoff.
+
+Step by step:
+  1. Open "Profit" from the sidebar.
+  2. Choose a view — Invoice Wise, Day Wise, Week Wise or Month Wise.
+  3. Set a date range and click "Apply".
+  4. Review Total Profit, Avg/Period and Best Period at the top, and the
+     detailed breakdown below.
+  5. Click "Export Excel" to save the analysis.
+
+
+================================================================================
+12. BACKUP & RESTORE
+    Screenshot: backup.png
+================================================================================
+Your data, protected automatically — no manual routine required.
+
+Features:
+  - Automatic backup on every app start and every 24 hours; the last 7
+    daily backups are always kept.
+  - Manual "Create Backup Now" button for on-demand backups.
+  - "Open Backup Folder" for direct file access.
+  - "Run Auto Backup Now" to force an immediate automatic-style backup.
+  - Optional Custom Backup Location — mirror every backup to a second
+    folder (USB drive, network share, cloud-sync folder) without changing
+    the main backup location.
+
+Step by step:
+  1. Open "Backup" from the sidebar.
+  2. For a one-off backup, click "Create Backup Now".
+  3. To also mirror backups elsewhere, enter or Browse to a folder under
+     "Custom Backup Location", click "Save Location", then "Copy All
+     Backups Here" to sync existing backups immediately.
+  4. Automatic daily backups require no action — they run silently in the
+     background.
+
+
+================================================================================
+13. SETTINGS
+    Screenshots: settings.png (General tab), settings_pdf.png (PDF Settings
+    tab)
+================================================================================
+Business rules and invoice appearance, fully in your control.
+
+General tab:
+  - Quick Calculator / GST Calculator toggles.
+  - Low Stock Alert threshold (used by the Dashboard's Low Stock counter).
+  - Business State (used for CGST/SGST vs. IGST determination).
+  - "Prices Include GST" toggle, for shops that price inclusive of tax.
+  - Danger Zone — Reset Complete Database (erases all invoices, products,
+    customers, sales and restores a clean database; irreversible).
+
+PDF Settings tab:
+  - Four invoice templates: A5 Classic, A5 Trend, A5 Dual, and A5 Portrait
+    (colour-customisable — Red, Sea Green, White, Blue, Violet, Orange,
+    Grey).
+  - Live "Preview" button on every template — generates a real sample PDF
+    with randomised demo data and opens it in a zoomable preview dialog, so
+    you see exactly what customers will receive before choosing a template.
+  - Invoice Copy Mode — Original Only / Original+Duplicate /
+    Original+Duplicate+Triplicate stamping for multi-copy printing.
+  - Customisable WhatsApp/SMS invoice message template — the same message
+    used by the Billing screen's F4 (WhatsApp) and F5 (SMS) shortcuts.
+
+Step by step (choosing an invoice template):
+  1. Open "Settings" from the sidebar, then the "PDF Settings" tab.
+  2. Click "Preview" next to any template to see a live sample invoice PDF
+     (zoom in/out with the +/- controls in the preview dialog).
+  3. Select the radio button next to the template you want to use.
+  4. If using A5 Portrait, pick a colour from the swatches shown.
+  5. Choose an Invoice Copy Mode if you print multiple copies per sale.
+  6. All future invoices use the selected template and settings
+     immediately — no restart required.
+
+Step by step (customising the WhatsApp/SMS message):
+  1. In Settings → PDF Settings, scroll to the WhatsApp Message section.
+  2. Edit the message template (placeholders for customer name, invoice
+     number and total are supported).
+  3. Save — the Billing screen's F4 (WhatsApp) and F5 (SMS) buttons will
+     use this exact message going forward, sent automatically along with
+     the invoice.
+
+
+================================================================================
+14. BUSINESS CALCULATOR (GST CALCULATOR)
+    Screenshot: gst_calculator.png
+================================================================================
+A floating, always-on-top calculator — one shortcut away from any screen.
+
+Features:
+  - GST tab — Add GST (Excl → Incl) or Remove GST (Incl → Excl) on any
+    amount, at any GST rate.
+  - Profit & Loss tab — cost price, selling price and quantity in; total
+    cost, revenue, profit/loss and margin % out.
+  - Principal tab — Simple Interest, Compound Interest, and Reverse
+    (solve for principal from a known total).
+  - Profit % tab — solve for Profit %, Selling Price, or Cost Price from
+    the other two values.
+  - Every calculation shows its formula inline, not just the answer.
+  - Draggable, frameless floating window; toggle with Ctrl+G from anywhere
+    in Automate.
+
+Step by step:
+  1. Press Ctrl+G from any screen to open the calculator (press again to
+     close).
+  2. Choose a tab: GST, Profit & Loss, Principal, or Profit %.
+  3. Enter the known values and click "Calculate".
+  4. Read the result cards and the formula line beneath them.
+  5. Click "Clear" to reset the tab, or drag the header to reposition the
+     panel.
+
+
+================================================================================
+15. GST INVOICE PDF OUTPUT
+    Screenshot: invoice_pdf_sample.png
+================================================================================
+Every sale produces a clean, print-ready GST invoice automatically.
+
+What's included on every generated invoice:
+  - Business name, address, phone and GSTIN.
+  - Invoice number and bill date.
+  - Customer name, address and contact number.
+  - Line items with HSN code, MRP, Batch No., Expiry, Qty, Rate, Discount,
+    Net Rate, CGST/SGST % and amount, and line Total.
+  - Subtotals row, GST-rate-wise tax breakup table, and a final Total
+    Amount box (Before Tax, SGST, CGST, Total).
+  - Bank details block and a Terms & Conditions area.
+  - "Original For Buyer" / "Duplicate" / "Triplicate" stamping, depending
+    on the Invoice Copy Mode chosen in Settings.
+
+This is the exact PDF attached automatically when an invoice is sent via
+WhatsApp (F4) or referenced by SMS (F5) from the Billing screen.
+
+
+================================================================================
+KEYBOARD SHORTCUTS — QUICK REFERENCE
+================================================================================
+Sidebar navigation (from anywhere in the app):
+  F1            Go to Billing
+  F2            Go to Purchase
+  F8            Go to Settings
+  Ctrl+G        Toggle the floating Business/GST Calculator
+
+On the Billing screen:
+  Ctrl+P        Save & Print
+  Ctrl+S        Save Invoice
+  F3            Save Invoice
+  F4            Send invoice via WhatsApp (auto-attach + message + send)
+  F5            Send invoice details via SMS
+  F6            Hold current invoice
+  F7            Recent Invoices
+  F12           Clear the current cart
+
+
+================================================================================
+END OF DOCUMENT
+================================================================================
