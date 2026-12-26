@@ -19,6 +19,7 @@
     </a>
     <nav class="nav-links">
       <a href="index.html">Home</a>
+      <a href="web-software.html">Web Software</a>
       <a href="features.html">Features</a>
       <a href="pricing.html">Pricing</a>
       <a href="docs.html" class="active">Documentation</a>
@@ -35,6 +36,7 @@
 <div class="nav-scrim"></div>
 <nav class="mobile-nav">
   <a href="index.html">Home</a>
+  <a href="web-software.html">Web Software</a>
   <a href="features.html">Features</a>
   <a href="pricing.html">Pricing</a>
   <a href="docs.html">Documentation</a>
@@ -47,15 +49,17 @@
   <div class="container">
     <div class="breadcrumb"><a href="index.html">Home</a><span>/</span><span>Documentation</span></div>
     <h1>Documentation</h1>
-    <p>Everything you need to install, configure and get the most out of Automate Billing Software.</p>
+    <p>Guides for the web software and for each Windows desktop edition.</p>
   </div>
 </section>
 
 <section class="container" style="padding-top:36px;">
   <div class="tabs" data-target="docs-tab-content">
-    <button class="tab-btn active" data-tab="general">General Documentation</button>
+    <button class="tab-btn active" data-tab="general">Desktop Basics</button>
+    <button class="tab-btn" data-tab="web">Web Software</button>
     <button class="tab-btn" data-tab="medicine">Medicine Billing Software <span class="badge-live" style="margin-left:8px;">Real product</span></button>
     <button class="tab-btn" data-tab="general-fmcg">General &amp; FMCG Billing <span class="badge-live" style="margin-left:8px;">Real product</span></button>
+    <button class="tab-btn" data-tab="healthcare">Healthcare Billing</button>
   </div>
 
   <div id="docs-tab-content">
@@ -88,8 +92,9 @@
 
       <section id="getting-started">
         <h2>Overview</h2>
-        <p>Automate Billing Software is a desktop billing application available in four editions — Retail Billing Suite, GST Billing Pro, Restaurant Billing and Wholesale &amp; Distribution. Every edition shares the same automation engine: invoices, tax calculation, stock levels and backups all update automatically as you work.</p>
-        <p>This documentation covers installation, day-to-day use of each core feature, and answers to common questions. Use the sidebar to jump to a section, or search above.</p>
+        <p>The Automate desktop software is a Windows billing application in four editions: General, FMCG, Medicine and Healthcare Billing. Invoices, tax calculation, stock levels and backups all update automatically as you work.</p>
+        <p>Automate is also available as <b>web software</b> that runs in the browser and on phones. It is a separate product with its own guide: open the <a href="#web-overview">Web Software</a> tab.</p>
+        <p>This tab covers installing the desktop software, day-to-day use of each core feature, and answers to common questions. Use the sidebar to jump to a section, or search above.</p>
       </section>
 
       <section id="installation">
@@ -185,7 +190,7 @@
         <div class="accordion">
           <div class="accordion-item">
             <div class="accordion-head">Do I need internet access to use the software?<svg viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div>
-            <div class="accordion-body"><div class="accordion-body-inner">No — Automate Billing works fully offline for billing, invoicing and inventory. Internet is only used for cloud backup sync and license activation.</div></div>
+            <div class="accordion-body"><div class="accordion-body-inner">The desktop software works fully offline for billing, invoicing and inventory. Internet is only used for cloud backup sync and license activation. The web software always needs an internet connection, because its data is kept on the server.</div></div>
           </div>
           <div class="accordion-item">
             <div class="accordion-head">Can I switch editions later?<svg viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div>
@@ -214,6 +219,456 @@
     </div>
   </div>
   </div>
+  <!-- ===== Web Software documentation tab ===== -->
+  <div class="tab-panel" data-panel="web">
+  <div class="docs-wrap">
+
+    <aside class="docs-side">
+      <input type="text" class="docs-search" placeholder="Search documentation..." aria-label="Search this documentation">
+      <nav class="docs-nav">
+        <div class="docs-group-label">Overview</div>
+        <a href="#web-overview">About the web software</a>
+        <a href="#web-engines">Billing engines</a>
+
+        <div class="docs-group-label">Getting started</div>
+        <a href="#web-start">Sign in &amp; set-up</a>
+        <a href="#web-navigation">Finding your way</a>
+
+        <div class="docs-group-label">Billing</div>
+        <a href="#web-billing">Invoice on a computer</a>
+        <a href="#web-phone">Billing on a phone</a>
+        <a href="#web-gst">GST &amp; discount rules</a>
+        <a href="#web-documents">Quotations, challans &amp; returns</a>
+        <a href="#web-printing">Printing &amp; layouts</a>
+        <a href="#web-whatsapp">WhatsApp</a>
+
+        <div class="docs-group-label">Stock &amp; purchases</div>
+        <a href="#web-products">Products &amp; stock</a>
+        <a href="#web-barcodes">Barcodes &amp; piece codes</a>
+        <a href="#web-batches">Batches &amp; expiry</a>
+        <a href="#web-medicine">Pharmacy features</a>
+        <a href="#web-purchases">Purchases &amp; AI bill reading</a>
+
+        <div class="docs-group-label">Money &amp; reports</div>
+        <a href="#web-parties">Customers &amp; payments</a>
+        <a href="#web-reports">Reports &amp; dashboard</a>
+        <a href="#web-marketing">Marketing</a>
+        <a href="#web-salesman">Salesman Portal</a>
+
+        <div class="docs-group-label">Tools &amp; administration</div>
+        <a href="#web-search">Smart search</a>
+        <a href="#web-staff">Staff &amp; companies</a>
+        <a href="#web-backup">Backup &amp; moving in</a>
+        <a href="#web-support">Help &amp; remote support</a>
+        <a href="#web-licence">Licence, demo &amp; passwords</a>
+
+        <div class="docs-group-label">Reference</div>
+        <a href="#web-shortcuts">Keyboard shortcuts</a>
+        <a href="#web-requirements">What you need</a>
+      </nav>
+    </aside>
+
+    <div class="docs-content">
+
+      <section id="web-overview">
+        <h2>About the web software</h2>
+        <p>Automate Softwares is a complete GST billing, inventory and customer-accounts system that runs in the web browser on any computer, and as an installable app on Android phones and iPhones. Nothing is installed on the shop's computer: you sign in with the user ID and password you are given, and your data is kept on the server with automatic backups.</p>
+        <div class="table-wrap">
+          <table class="compare text">
+            <thead><tr><th>Item</th><th>Detail</th></tr></thead>
+            <tbody>
+              <tr><td>Made for</td><td>Retail shops, wholesalers, distributors, FMCG and grocery businesses, pharmacies and medical stores</td></tr>
+              <tr><td>Works on</td><td>Any computer with Google Chrome or Microsoft Edge (Windows, Mac or Linux), tablets, and Android phones and iPhones as an installed app</td></tr>
+              <tr><td>Tax</td><td>CGST + SGST within the state, IGST across states, HSN summaries, GST reports and e-way bill files</td></tr>
+              <tr><td>Languages</td><td>Screens in English. The AI assistant and festival posters work in English, Hindi and Bengali.</td></tr>
+              <tr><td>Version described</td><td>1.0.0</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="callout">Using the Windows software instead? Open the <b>Medicine</b>, <b>General &amp; FMCG</b> or <b>Healthcare</b> tab above. The web software is a separate product with its own login and licence.</div>
+      </section>
+
+      <section id="web-engines">
+        <h2>The three billing engines</h2>
+        <p>Each customer gets one billing engine, chosen for its trade. It decides which features and invoice layouts you see.</p>
+        <div class="table-wrap">
+          <table class="compare text">
+            <thead><tr><th>Engine</th><th>Best for</th><th>What it includes</th></tr></thead>
+            <tbody>
+              <tr><td>General</td><td>Electrical, hardware, garments, mobile phones, stationery, other retail and wholesale shops, and service businesses</td><td>Products, stock, GST bills, barcodes and labels, a code on each piece, every report. No batches or expiry dates.</td></tr>
+              <tr><td>FMCG</td><td>Grocery and FMCG shops, distributors and stockists</td><td>Everything in General, plus batches with expiry dates (earliest expiry sold first), billing from the printed MRP, and FMCG invoice layouts</td></tr>
+              <tr><td>Medicine</td><td>Pharmacies, chemists and medical stores</td><td>Everything in FMCG, plus search by salt, drug schedules, rack and pack size, patient and doctor details, the Rx Register and voice billing</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>We set the engine when your licence is created. You can see it in <b>Settings → Inventory &amp; Engine</b>. To change it, contact us; bills already made keep their layout.</p>
+      </section>
+
+      <section id="web-start">
+        <h2>Signing in and first-day set-up</h2>
+        <p>We give you a web address, a user ID and a password. Open the address in Chrome or Edge and press Sign in. There is no sign-up screen: accounts are made only by us. The first login is the administrator, in the proprietor's name.</p>
+        <ol>
+          <li><b>Settings → Business Profile:</b> name, address, state, GSTIN, phone and signature caption. Pharmacies add their drug licence number and food businesses their FSSAI number. The state decides CGST + SGST or IGST.</li>
+          <li><b>Settings → General:</b> whether the prices you type include GST, rounding, previous balance on invoices, and the default payment mode.</li>
+          <li><b>Settings → Inventory &amp; Engine:</b> low-stock level, expiry alert window, units, GST rates, MRP billing and multi-unit selling.</li>
+          <li><b>The look of your bills:</b> Branding, Invoice Templates, QR &amp; Bank Details, Terms &amp; Conditions and Numbering Rules.</li>
+          <li><b>Products, customers and suppliers:</b> add them one by one, or bring them in from Excel.</li>
+          <li><b>Staff:</b> create logins in Manage Users and choose what each may see and do.</li>
+          <li><b>First bill:</b> Billing → New Invoice, or <span class="kbd">Alt+N</span>.</li>
+        </ol>
+        <div class="callout"><b>Practise first:</b> Settings → Demo Data fills the company with a complete sample shop. Try every feature or train staff, then remove it in one click.</div>
+      </section>
+
+      <section id="web-navigation">
+        <h2>Finding your way around</h2>
+        <div class="table-wrap">
+          <table class="compare text">
+            <thead><tr><th>Menu</th><th>Pages</th></tr></thead>
+            <tbody>
+              <tr><td>Billing</td><td>New Invoice, Sales Invoices, Quotations, Delivery Challans, Credit Notes, Debit Notes, Sales Orders</td></tr>
+              <tr><td>Inventory</td><td>Products, Manage Stock, QR &amp; Barcodes, New Purchase, Purchase Bills</td></tr>
+              <tr><td>Parties</td><td>Customers, Suppliers, Payments In / Out, Payment Reminders</td></tr>
+              <tr><td>Reports</td><td>Sales, Advanced Sales, Purchase, Advanced Purchases, Stock / FIFO, GST, Note &amp; Challan Reports, Profit, Rx Register (Medicine engine)</td></tr>
+              <tr><td>Marketing</td><td>Schemes, Bulk WhatsApp, Festival Greetings, Price List PDF</td></tr>
+              <tr><td>Administration</td><td>Settings, Manage Users, Companies, Backup &amp; Restore, Activity Log</td></tr>
+              <tr><td>Help</td><td>Guide, Remote Support, WhatsApp Outbox</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <ul class="doc-list">
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span><b>On a computer:</b> the sidebar lists every page with its keyboard key. The top bar shows the engine, GST mode, company name, calculator and Ask AI.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span><b>On a phone:</b> the bottom bar has Home, Bills, a blue + for a new bill, Products and Menu.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span><b>Lists:</b> every list has a search box, sortable columns, and PDF and Excel export.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span><b>Staff</b> see only the pages they have permission for.</span></li>
+        </ul>
+      </section>
+
+      <section id="web-billing">
+        <h2>Making a sales invoice on a computer</h2>
+        <p>Go to <b>Billing → New Invoice</b>, or press <span class="kbd">Alt+N</span> from anywhere.</p>
+        <ol>
+          <li><b>Customer:</b> type part of the name or phone number. Leave it empty for a walk-in, or press + New to add a customer without leaving the bill.</li>
+          <li><b>Items:</b> type a name or code, or scan a barcode, and press <span class="kbd">Enter</span>. <b>Camera</b> reads barcodes and QR codes one after another.</li>
+          <li><b>Each line:</b> change quantity, unit, rate and discount. The %/₹ button switches the discount type.</li>
+          <li><b>Bill details:</b> the invoice number fills in by itself. The place of supply decides CGST + SGST or IGST.</li>
+          <li><b>Additional discount (optional):</b> rupees or a per cent off the whole bill.</li>
+          <li><b>Payment:</b> amount received and mode: Cash, UPI, Card, Bank Transfer, Cheque or Credit.</li>
+          <li><b>Save:</b> <span class="kbd">Ctrl+S</span> to save, <span class="kbd">Ctrl+P</span> to save and print, <span class="kbd">Ctrl+W</span> or <span class="kbd">Alt+W</span> to save and send on WhatsApp.</li>
+        </ol>
+        <h3>How payment is decided</h3>
+        <ul class="doc-list">
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span>Choosing Cash, UPI or Card means paid in full, unless you typed an amount.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span>Credit means nothing is received now. An unpaid bill needs a saved customer.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span>Left as it is, a walk-in pays in full and a saved customer's bill goes on their account.</span></li>
+        </ul>
+        <p>The whole bill can be made without the mouse: <span class="kbd">Tab</span> moves between matches and boxes, <span class="kbd">Enter</span> picks and moves on, <span class="kbd">Esc</span> closes a list.</p>
+      </section>
+
+      <section id="web-phone">
+        <h2>Billing on a phone</h2>
+        <p>On a phone the bill has two steps, shown at the top. Tap either to go to it.</p>
+        <ol>
+          <li><b>Bill Info:</b> choose the customer, then type item names or tap <b>Scan</b> and point the phone at each code. Large − and + buttons change the quantity; the pencil changes unit, GST or batch.</li>
+          <li><b>Payment:</b> check the total, add an additional discount if needed, choose how the customer paid, and tap <b>Save</b>. Then open the PDF, send it on WhatsApp or start the next bill.</li>
+        </ol>
+        <p>The rules are the same as on a computer; only the screen is arranged for the phone.</p>
+      </section>
+
+      <section id="web-gst">
+        <h2>GST, prices and discounts: the rules</h2>
+        <div class="table-wrap">
+          <table class="compare text">
+            <thead><tr><th>Prices include GST</th><th>What the rate means</th><th>Example at 18%</th></tr></thead>
+            <tbody>
+              <tr><td>On</td><td>The rate you type is the final price; tax is taken out of it</td><td>Rate 118 = 100 + GST 18</td></tr>
+              <tr><td>Off</td><td>GST is added on top of the rate</td><td>Rate 100 + GST 18 = 118</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <ul class="doc-list">
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span><b>CGST + SGST or IGST:</b> same state splits GST equally; another state uses IGST.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span><b>MRP ceiling:</b> no line can be billed above the product's (or batch's) MRP. The line turns red and the bill cannot be saved until it is corrected. Products with MRP 0 are not checked.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span><b>Discount guardrails:</b> above 100%, larger than the line, or below zero is refused.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span><b>Additional discount:</b> shared over the items in proportion, so taxable value and GST come down with it.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span><b>MRP Base Discount billing:</b> bill from the printed MRP and enter only a discount per cent.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span><b>Multi-unit selling:</b> sell in Pcs or Box; stock is always kept in the base unit.</span></li>
+        </ul>
+        <p>Each bill remembers the GST mode it was made with, so changing the setting never changes old bills.</p>
+      </section>
+
+      <section id="web-documents">
+        <h2>Quotations, challans, returns and orders</h2>
+        <div class="table-wrap">
+          <table class="compare text">
+            <thead><tr><th>Document</th><th>What it does</th></tr></thead>
+            <tbody>
+              <tr><td>Quotation</td><td>A price offer. Does not change stock or accounts, and becomes an invoice with one click.</td></tr>
+              <tr><td>Delivery Challan</td><td>Goods sent before billing. Becomes an invoice later.</td></tr>
+              <tr><td>Credit Note (sales return)</td><td>Load from invoice and pick the returned items. Stock comes back and the customer's balance goes down.</td></tr>
+              <tr><td>Debit Note (purchase return)</td><td>Stock goes out and the amount you owe the supplier goes down.</td></tr>
+              <tr><td>Sales Order</td><td>Orders from field salesmen's phones arrive here and become invoices with one click.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Cancelling an invoice or note reverses its stock and payments but keeps its number, so the series has no gaps.</p>
+      </section>
+
+      <section id="web-printing">
+        <h2>Printing, PDF and invoice layouts</h2>
+        <p>There are 11 layouts in 6 designs. Choose the default for each document in <b>Settings → Invoice Templates</b>.</p>
+        <div class="table-wrap">
+          <table class="compare text">
+            <thead><tr><th>Layout</th><th>Paper</th></tr></thead>
+            <tbody>
+              <tr><td>Classic</td><td>A4, half-A4 (A5), or two copies on one A4</td></tr>
+              <tr><td>Trend</td><td>A4</td></tr>
+              <tr><td>Brand Showcase</td><td>A4, with the brand logos you deal in</td></tr>
+              <tr><td>Composite GST</td><td>A4, with CGST / SGST or IGST on every line and a full HSN summary</td></tr>
+              <tr><td>Wholesale</td><td>A4 or half-A4 (A5)</td></tr>
+              <tr><td>FMCG / Pharmacy</td><td>Half-A4 (A5), or two copies on one A4, with licence numbers, batch, expiry and MRP</td></tr>
+              <tr><td>Thermal</td><td>80 mm roll</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <ul class="doc-list">
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span><b>Half-A4 bills</b> print at true size on ordinary A4 paper. About 12 items fit on half a sheet.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span><b>Columns &amp; Copies</b> sets which columns print and the Original / Duplicate / Triplicate stamp.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span><b>E-Way Bill JSON:</b> on a saved invoice, fill in transporter, vehicle and distance, then download the file for the government portal.</span></li>
+        </ul>
+      </section>
+
+      <section id="web-whatsapp">
+        <h2>WhatsApp</h2>
+        <div class="table-wrap">
+          <table class="compare text">
+            <thead><tr><th>Mode</th><th>Set-up</th><th>How it works</th></tr></thead>
+            <tbody>
+              <tr><td>Click-to-chat (default, free)</td><td>None</td><td>WhatsApp opens with the message and invoice link typed. You press Send.</td></tr>
+              <tr><td>WhatsApp Business Cloud API</td><td>Your Meta access token and phone-number ID</td><td>Messages and invoice PDFs are sent automatically</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <ul class="doc-list">
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span>Customers open the invoice link on their phone without signing in.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span>Message templates can use the customer, amount, balance, link and UPI ID.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span>In click-to-chat mode, automatic messages wait in <b>Help → WhatsApp Outbox</b>, sent with one click each.</span></li>
+        </ul>
+      </section>
+
+      <section id="web-products">
+        <h2>Products and stock</h2>
+        <p><b>Inventory → Products → Add Product.</b> Only the product name is required; everything else can be filled in later.</p>
+        <ul class="doc-list">
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span><b>Net rate</b> in the product list shows what a customer will actually pay under your current settings.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span><b>Adjust stock</b> corrects counting errors, with a reason that is kept.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span><b>Damaged stock</b> moves units out of saleable stock but still counts them.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span><b>Manage Stock</b> is a spreadsheet-style screen for fast bulk changes to prices, GST, HSN and stock.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span><b>Import from Excel</b> brings in the whole list from our template, or another program's file with its own headings.</span></li>
+        </ul>
+        <p>A sale larger than the stock is refused, unless you allow it in Settings → Inventory &amp; Engine.</p>
+      </section>
+
+      <section id="web-barcodes">
+        <h2>Barcodes, QR labels and piece codes</h2>
+        <ul class="doc-list">
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span>Every product has a barcode: the maker's own, or a new 13-digit EAN-13 number made when you save.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span><b>Labels:</b> A4 sticker sheets of 65, 40 or 24, label-printer rolls, or your own size. Choose barcode or QR code, and what prints on the label.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span><b>Scanning:</b> any USB or Bluetooth scanner, or the computer's or phone's camera. QR codes need a 2D scanner or a camera.</span></li>
+        </ul>
+        <h3>A code on each piece</h3>
+        <p>For goods sold one by one, such as bulbs, fans or phones, tick <b>Each piece has its own code</b> in the product form. A piece can be sold only once, and <b>Pieces &amp; their codes</b> shows where each one came from and which bill it went out on.</p>
+      </section>
+
+      <section id="web-batches">
+        <h2>Batches and expiry (FMCG and Medicine)</h2>
+        <ul class="doc-list">
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span>Every purchase makes a batch with its own number, expiry date, MRP and cost.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span>The batch that expires first is sold first. If one batch is not enough, the line is split by itself.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span>Expired batches are not sold, unless you allow it (not recommended).</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span><b>Expiry Watch</b> and <b>Dead Stock</b> panels on the Dashboard show what needs attention.</span></li>
+        </ul>
+      </section>
+
+      <section id="web-medicine">
+        <h2>The Medicine engine (pharmacies)</h2>
+        <ul class="doc-list">
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span><b>Search by salt:</b> typing “paracetamol” finds every brand that contains it, with schedule, manufacturer and rack.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span><b>Schedule marks:</b> G, H, H1, X and NDPS show on the bill line and the printed invoice.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span><b>Patient &amp; doctor:</b> a bill with a Schedule H1, X or narcotic medicine cannot be saved until both names are filled in. Schedule H can be added in Settings.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span><b>Rx Register</b> (<span class="kbd">Alt+R</span>): every sale of Schedule H1, X and narcotic medicines, as PDF or Excel for a drug inspector.</span></li>
+        </ul>
+        <h3>Voice billing</h3>
+        <p>Press <span class="kbd">F4</span> on a computer, or tap <b>Voice</b> on a phone, and speak: “Amoxicillin 500, 10” adds 10 of that medicine. It finds misheard names and salts, and asks when it is not sure. “Undo” takes the last one off.</p>
+        <div class="callout">Voice billing works in Chrome and Edge, and in Safari on an iPhone. It needs the internet: the browser sends what is said to its own speech service.</div>
+      </section>
+
+      <section id="web-purchases">
+        <h2>Purchases and reading bills with AI</h2>
+        <p><b>Inventory → New Purchase:</b> choose the supplier, enter the bill number and date, add the items, enter what was paid, and save. Stock goes up, cost and selling prices update, batches are created and the supplier's account changes.</p>
+        <h3>Read bill with AI</h3>
+        <ol>
+          <li>Press <b>Read bill with AI</b> and choose the supplier's bill as a PDF or photo.</li>
+          <li>The form fills in: supplier, bill number, date and every line with quantity, rate, discount, GST, MRP, batch and expiry.</li>
+          <li>The software works out every line again, checks the totals and tests the supplier's GSTIN.</li>
+          <li>You check what is listed in the box above the form. New suppliers and products can be added with one button.</li>
+          <li>Press <b>Save</b>. Nothing is saved before that, and each supplier's product names are remembered for next time.</li>
+        </ol>
+        <div class="callout warn">A PDF made by billing software is read best; a photo can be misread, so compare every line. Each reading handles up to 4 scanned pages or one photo, or a text PDF of up to 12 pages, and each company can read up to 60 bills an hour.</div>
+      </section>
+
+      <section id="web-parties">
+        <h2>Customers, suppliers and money</h2>
+        <ul class="doc-list">
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span><b>Ledger:</b> a running statement for any dates, as PDF or Excel.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span><b>Credit Chat:</b> a WhatsApp-style timeline of bills due and payments made. Add a payment straight from the chat.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span><b>Payments In / Out:</b> money received and paid, by Cash, UPI, Card, Bank Transfer or Cheque.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span><b>Payment Reminders:</b> set a credit cycle in days. Overdue customers are listed, and one click sends a WhatsApp reminder that can carry your UPI ID.</span></li>
+        </ul>
+      </section>
+
+      <section id="web-reports">
+        <h2>Reports and the Dashboard</h2>
+        <div class="table-wrap">
+          <table class="compare text">
+            <thead><tr><th>Report</th><th>What it shows</th></tr></thead>
+            <tbody>
+              <tr><td>Sales / Advanced Sales</td><td>Bill by bill, or item by item with your choice of columns and several customers or products at once</td></tr>
+              <tr><td>Purchase / Advanced Purchases</td><td>The same for what you buy</td></tr>
+              <tr><td>Stock / FIFO</td><td>Opening, inward, outward and closing stock, valued first-in-first-out</td></tr>
+              <tr><td>GST Report</td><td>HSN-wise and invoice-wise, with CGST, SGST and IGST, for sales and purchases</td></tr>
+              <tr><td>Note &amp; Challan Reports</td><td>Credit notes, debit notes, challans and quotations</td></tr>
+              <tr><td>Profit</td><td>By bill, product, customer or day</td></tr>
+              <tr><td>Rx Register</td><td>Medicine engine: scheduled medicines with patient and doctor</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Every report exports to PDF and Excel. The <b>Dashboard</b> shows today's sales, this month, money to receive and to pay, and cards for low stock, expiring batches, reminders and salesman orders.</p>
+      </section>
+
+      <section id="web-marketing">
+        <h2>Marketing</h2>
+        <ul class="doc-list">
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span><b>Schemes:</b> discount, free-item, cashback or points schemes, with each customer's progress.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span><b>Bulk WhatsApp:</b> send an announcement to all or chosen customers.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span><b>Festival Greetings:</b> posters with your logo in English, Hindi or Bengali.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span><b>Price List PDF:</b> a clean price list to download or share.</span></li>
+        </ul>
+      </section>
+
+      <section id="web-salesman">
+        <h2>The Online Salesman Portal (add-on)</h2>
+        <ol>
+          <li>Create an account for each salesman in <b>Administration → Salesman Portal</b>.</li>
+          <li>Send them the portal link on WhatsApp. They sign in on their phone and can install it.</li>
+          <li>They place orders and record collections while visiting shops.</li>
+          <li>Orders reach <b>Billing → Sales Orders</b> at once, ready to become invoices. Customers get a WhatsApp acknowledgement for payments.</li>
+        </ol>
+      </section>
+
+      <section id="web-search">
+        <h2>Search that forgives typing mistakes</h2>
+        <div class="table-wrap">
+          <table class="compare text">
+            <thead><tr><th>What is typed</th><th>What is found</th></tr></thead>
+            <tbody>
+              <tr><td>switch 10 amp</td><td>10 AMP EURO SWITCH (words in any order)</td></tr>
+              <tr><td>swich, sokit, geezer</td><td>Switch, socket, geyser (spelling slips)</td></tr>
+              <tr><td>tube light</td><td>TUBELIGHT (together or apart)</td></tr>
+              <tr><td>10A, 10 ampere</td><td>10 AMP (units written any way)</td></tr>
+              <tr><td>10 amp</td><td>Never 16 AMP: numbers are never guessed</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>An exact barcode or item code always comes first. When the spelling was corrected, the list says so.</p>
+      </section>
+
+      <section id="web-staff">
+        <h2>Staff, permissions and companies</h2>
+        <ul class="doc-list">
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span><b>Manage Users:</b> a login for each member of staff, with View, Add, Edit and Delete chosen separately for every page.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span><b>Activity Log:</b> who did what and when, for administrators.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span><b>Companies:</b> more businesses or branches, up to your licence limit, each with its own separate database. Switch from the company name at the top.</span></li>
+        </ul>
+      </section>
+
+      <section id="web-backup">
+        <h2>Backups, restore and moving from another software</h2>
+        <ul class="doc-list">
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span>A safety backup of every company is taken each time the server starts. <b>Back up now</b> and <b>Download</b> work at any time.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span>Every restore first takes another backup, so a restore can be undone.</span></li>
+        </ul>
+        <h3>Bringing in your old data</h3>
+        <ol>
+          <li>Go to <b>Backup &amp; Restore</b> and choose the old program's SQLite (.db) backup, or its .xlsx or .csv files of products, customers, suppliers and sale bills.</li>
+          <li>Columns are matched by their headings. Change any match that is wrong.</li>
+          <li>Press <b>Check</b> for a full trial run: what will be added, updated or skipped, and why.</li>
+          <li>Press <b>Import</b>. A safety backup is taken first.</li>
+        </ol>
+        <div class="callout">The backup import goes into an empty company and leaves out purchases, returns and quotations. Old .xls files must first be saved as .xlsx.</div>
+      </section>
+
+      <section id="web-support">
+        <h2>Help, Ask AI and Remote Support</h2>
+        <ul class="doc-list">
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span><b>Guide:</b> the complete built-in manual, with search.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span><b>Ask AI:</b> answers “how do I…” questions in English, Hindi or Bengali.</span></li>
+        </ul>
+        <h3>Remote Support</h3>
+        <ol>
+          <li>Open <b>Help → Remote Support</b>, press Generate code and read out the 9-digit code. It is valid for 15 minutes.</li>
+          <li>Support asks for View or Control access. Nothing happens until you press <b>Allow</b>.</li>
+          <li>The session ends after 60 minutes, or whenever you press <b>End</b>.</li>
+        </ol>
+        <p>Support works only inside the billing software, never on your computer, and can never open Manage Users.</p>
+      </section>
+
+      <section id="web-licence">
+        <h2>Licence, demo and passwords</h2>
+        <ul class="doc-list">
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span><b>Licence:</b> has a validity period and is renewed. Settings → License &amp; Advanced shows the date and your user and company limits.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span><b>Reminder:</b> shown at the top of every screen in the last 15 days. After expiry, sign-in stops until renewal; no data is lost.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span><b>Demo:</b> a full working account for one month. It can become a full account at any time and everything entered stays.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span><b>Forgotten password:</b> click Forgot password, read us the request code, and we give you a one-time reset code valid for 30 minutes.</span></li>
+        </ul>
+        <div class="callout warn">When a demo ends, the account and its data are deleted from the software. Ask for a full account before the end date to keep your work.</div>
+      </section>
+
+      <section id="web-shortcuts">
+        <h2>Keyboard shortcuts</h2>
+        <div class="table-wrap">
+          <table class="compare text">
+            <thead><tr><th>Keys</th><th>What it does</th></tr></thead>
+            <tbody>
+              <tr><td><span class="kbd">Alt</span> + letter</td><td>Opens that page. The key is written beside each page in the sidebar.</td></tr>
+              <tr><td><span class="kbd">Alt+N</span></td><td>New invoice</td></tr>
+              <tr><td><span class="kbd">Ctrl+G</span></td><td>GST calculator</td></tr>
+              <tr><td><span class="kbd">Ctrl+S</span> or <span class="kbd">F9</span></td><td>Save the bill</td></tr>
+              <tr><td><span class="kbd">Ctrl+P</span></td><td>Save and print</td></tr>
+              <tr><td><span class="kbd">Ctrl+W</span> or <span class="kbd">Alt+W</span></td><td>Save and send on WhatsApp</td></tr>
+              <tr><td><span class="kbd">F2</span></td><td>Jump to the item search</td></tr>
+              <tr><td><span class="kbd">F4</span></td><td>Voice billing (Medicine engine)</td></tr>
+              <tr><td><span class="kbd">/</span></td><td>Jump to the search box in a list</td></tr>
+              <tr><td><span class="kbd">Esc</span></td><td>Close a dialog, list or the calculator</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="web-requirements">
+        <h2>What you need, and good to know</h2>
+        <ul class="doc-list">
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span><b>Computer:</b> an up-to-date Chrome or Edge and an internet connection.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span><b>Phone:</b> Android with Chrome, or iPhone with Safari.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span><b>Printers:</b> any A4 printer, an 80 mm thermal printer, and a label printer or A4 sticker sheets for labels.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span><b>Scanners:</b> any USB or Bluetooth scanner, or the camera.</span></li>
+        </ul>
+        <div class="callout warn"><b>No offline billing:</b> bills cannot be made or viewed without an internet connection, because everything is kept on the server. If your shop often loses its connection, look at the desktop software.</div>
+      </section>
+
+    </div>
+  </div>
+  </div>
+  <!-- ===== /Web Software documentation tab ===== -->
   <!-- ===== Medicine Billing Software documentation tab ===== -->
   <div class="tab-panel" data-panel="medicine">
   <div class="docs-wrap">
@@ -227,6 +682,7 @@
         <div class="docs-group-label">Daily operations</div>
         <a href="#med-dashboard">Dashboard</a>
         <a href="#med-billing">Billing (Point of Sale)</a>
+        <a href="#med-quotations">Quotations &amp; Orders</a>
         <a href="#med-purchase">Purchase (Stock In)</a>
         <a href="#med-inventory">Inventory</a>
 
@@ -246,11 +702,17 @@
         <a href="#med-settings">Settings</a>
         <a href="#med-pdf-output">GST Invoice PDF Output</a>
 
+        <div class="docs-group-label">Platform</div>
+        <a href="#med-multi-company">Multi-Company</a>
+        <a href="#med-salesman">Salesman</a>
+        <a href="#med-remote-support">Remote Support</a>
+
         <div class="docs-group-label">System</div>
         <a href="#med-backup">Backup &amp; Restore</a>
 
         <div class="docs-group-label">Reference</div>
         <a href="#med-shortcuts">Keyboard Shortcuts</a>
+        <a href="#med-guide">In-App Guide</a>
       </nav>
     </aside>
 
@@ -270,11 +732,12 @@
         </div>
         <p>Everything that matters is visible the moment Automate opens.</p>
         <ul class="doc-list">
-          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> Live stat cards: Low Stock Items, Out of Stock, Damaged Stock, Today's Sales — updated in real time</li>
-          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> Sales trend chart with 7D / 15D / 1M / 3M quick ranges plus a custom from-to date picker</li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> Live stat cards: Low Stock Items, Out of Stock, Damaged Stock, Today's Sales, Lowest Selling — updated in real time</li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> Sales trend chart with 7D / 15D / 1M / 3M quick ranges plus a custom from-to date picker, alongside a Top 5 best-sellers list</li>
           <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> Dead Stock panel — items with zero recent sales and the value tied up in them, for a chosen date range</li>
           <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> Expiring Medicines panel — separate counters for medicines already EXPIRED and those EXPIRING within 30 days</li>
           <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> Quick Actions panel — one-click shortcuts to New Quotation, New Order, Price List, Add Product, Add Supplier, Payments Out</li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> Quick-access icons for the In-App Guide, Remote Support, Salesman and the Business Calculator</li>
         </ul>
         <h3>Reading the dashboard</h3>
         <ol>
@@ -334,6 +797,17 @@
         </ol>
       </section>
 
+      <section id="med-quotations">
+        <h2>Quotations &amp; Orders</h2>
+        <p>Quotations and orders let you commit a price to paper without touching stock — nothing is deducted from inventory until the quotation is confirmed into a real invoice.</p>
+        <ul class="doc-list">
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> Quotations don't touch stock until they're confirmed</li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> One-click convert a quotation or order into a real invoice</li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> Print or export as PDF at either the quotation or the confirmed-invoice stage</li>
+        </ul>
+        <p>Start a new one from the Dashboard's Quick Actions panel ("New Quotation" or "New Order").</p>
+      </section>
+
       <section id="med-purchase">
         <h2>Purchase (Stock In)</h2>
         <div class="doc-shot">
@@ -346,10 +820,11 @@
           <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> Custom "Invoice No." field — record the supplier's own bill number alongside Automate's internal reference</li>
           <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> "Date" field with a calendar picker — backdate a purchase to match the supplier's paperwork; it still lands correctly in date-filtered reports</li>
           <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> Per-item entry: Qty, Cost, Discount %, Expiry (MM/YYYY), Batch No., MRP</li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> A live "Last Purchase Price" hint appears above the Cost field, so you can spot a price change as you type</li>
           <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> "Available stock" indicator for the selected product before adding</li>
           <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> "Add Product" tab — register a brand-new product without leaving the Purchase screen</li>
           <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> "Import from Excel" tab — bulk-load a purchase invoice from a spreadsheet instead of entering items one by one</li>
-          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> Save (record only) or Save PDF (record + generate a printable purchase invoice)</li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> Save (record only) or Save PDF (record + generate a printable purchase invoice) — every field you enter (cost, GST, discount, MRP, batch, expiry) is preserved</li>
         </ul>
         <h3>Recording a purchase, step by step</h3>
         <ol>
@@ -441,6 +916,7 @@
         <ul class="doc-list">
           <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> Customer Ledger table: Customer, Phone, Invoices, Balance, Status (Settled / Due)</li>
           <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> Insight panels: Best Payment Frequency, Most Invoices, Star Customers</li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> Automatic due-payment reminders, sent via WhatsApp using an editable reminder template and your UPI ID</li>
           <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> Search by customer name or phone number</li>
         </ul>
         <h3>Using the Credit Book</h3>
@@ -483,6 +959,7 @@
         <ul class="doc-list">
           <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> Sales Report — invoice-wise Subtotal, Discount, Taxable and Grand Total, searchable by invoice or customer</li>
           <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> Purchase Report — the purchase-side equivalent of the Sales Report</li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> Advanced Sales &amp; Advanced Purchase Reports — customisable columns, primary and item-level filters, live search, and Summarize-by-group, with the same PDF/Excel export</li>
           <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> Stock / FIFO Report — stock valuation using First-In-First-Out costing</li>
           <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> GST Report — consolidated GST figures for return filing</li>
           <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> Credit Note Report / Debit Note Report — returns and adjustments issued to customers or suppliers</li>
@@ -556,6 +1033,7 @@
           <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> Every calculation shows its formula inline, not just the answer</li>
           <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> Draggable, frameless floating window; toggle with <span class="kbd">Ctrl+G</span> from anywhere in Automate</li>
         </ul>
+        <div class="callout">The dashboard's quick-access icons also open <b>Ask AI</b> — a guide chat that answers "how do I…" questions in English, Hindi or Bengali.</div>
         <h3>Using the calculator</h3>
         <ol>
           <li>Press <span class="kbd">Ctrl+G</span> from any screen to open the calculator (press again to close).</li>
@@ -653,6 +1131,37 @@
         <div class="callout">Restoring a backup replaces current data. Take a fresh manual backup first if you're unsure.</div>
       </section>
 
+      <section id="med-multi-company">
+        <h2>Multi-Company</h2>
+        <p>Run more than one business — or more than one branch — from a single install, each with its own fully isolated database.</p>
+        <ul class="doc-list">
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> Switch between companies from the sidebar — each keeps its own invoices, stock, customers and reports</li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> New companies are provisioned by us via your license — it's not a self-service signup</li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> "Refresh Companies" pulls in license changes (e.g. a newly added company) without needing to reactivate</li>
+        </ul>
+      </section>
+
+      <section id="med-salesman">
+        <h2>Salesman</h2>
+        <span class="badge-live" style="background:var(--indigo-50);color:var(--indigo-600);margin-bottom:14px;display:inline-block;">Licensed add-on</span>
+        <p>Give field salesmen their own login, and let their orders and collections sync straight back into Automate.</p>
+        <ul class="doc-list">
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> Field salesman logins, created and managed from the desktop app</li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> Orders and payments they take in the field sync in from a companion mobile app</li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> An automatic WhatsApp acknowledgement is sent whenever a salesman collects a payment</li>
+        </ul>
+      </section>
+
+      <section id="med-remote-support">
+        <h2>Remote Support</h2>
+        <p>Let our support team see and control your Automate window directly, only when you allow it.</p>
+        <ul class="doc-list">
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> A short session code plus an explicit Allow/Deny prompt starts every session</li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> Support can see and click only inside Automate's own window — not the rest of your desktop</li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> Disconnect instantly at any time from your side</li>
+        </ul>
+      </section>
+
       <section id="med-shortcuts">
         <h2>Keyboard Shortcuts — Quick Reference</h2>
         <h3>Sidebar navigation (from anywhere in the app)</h3>
@@ -685,6 +1194,16 @@
         </div>
       </section>
 
+      <section id="med-guide">
+        <h2>In-App Guide</h2>
+        <p>A built-in, searchable guide covers every module above — you don't need this website open while you work.</p>
+        <ul class="doc-list">
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> Step-by-step walkthroughs for every module, opened from the Dashboard's Guide icon</li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> Full English, Hindi and Bengali translations, with in-guide search</li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> Paired with <b>Ask AI</b> (in the Business Calculator area) for free-form "how do I…" questions</li>
+        </ul>
+      </section>
+
     </div>
   </div>
   </div>
@@ -703,6 +1222,7 @@
         <div class="docs-group-label">Daily operations</div>
         <a href="#gf-dashboard">Dashboard</a>
         <a href="#gf-billing">Billing (Point of Sale)</a>
+        <a href="#gf-quotations">Quotations &amp; Orders</a>
         <a href="#gf-purchase">Purchase (Stock In)</a>
         <a href="#gf-inventory">Inventory</a>
 
@@ -719,9 +1239,18 @@
 
         <div class="docs-group-label">Tools &amp; configuration</div>
         <a href="#gf-settings">Settings</a>
+        <a href="#gf-tools">Tools</a>
+
+        <div class="docs-group-label">Platform</div>
+        <a href="#gf-multi-company">Multi-Company</a>
+        <a href="#gf-salesman">Salesman</a>
+        <a href="#gf-remote-support">Remote Support</a>
 
         <div class="docs-group-label">System</div>
         <a href="#gf-backup">Backup &amp; Restore</a>
+
+        <div class="docs-group-label">Reference</div>
+        <a href="#gf-guide">In-App Guide</a>
       </nav>
     </aside>
 
@@ -729,8 +1258,8 @@
 
       <section id="gf-overview">
         <h2>About this edition — General &amp; FMCG Billing</h2>
-        <p>This is Automate's general-purpose billing engine, built for retail and FMCG shops rather than pharmacies. It skips medicine-specific tracking (batch numbers, expiry, strip/piece billing) in favour of straightforward product billing, MRP-based discounting, and customer credit management.</p>
-        <p>Under Settings, an <b>FMCG Engine</b> toggle turns on FMCG-specific billing behaviour inside this same install — so General and FMCG billing run from one application rather than two separate products.</p>
+        <p>This is Automate's general-purpose billing engine, built for retail and FMCG shops. In plain General mode it's straightforward product billing, MRP-based discounting, and customer credit management — no batch or expiry entry required.</p>
+        <p>Under Settings, an <b>FMCG Engine</b> toggle turns on FMCG-specific billing behaviour inside this same install — batch numbers, expiry dates, FEFO allocation and an Expired-stock list — so General and FMCG billing run from one application rather than two separate products.</p>
       </section>
 
       <section id="gf-dashboard">
@@ -754,15 +1283,18 @@
           <img src="screenshots/03_billing.png" alt="General/FMCG billing screen with customer fields, product search and bill summary">
           <div class="doc-shot-caption"><svg viewBox="0 0 24 24" fill="none"><path d="M7 3h10a1 1 0 0 1 1 1v16l-3-2-3 2-3-2-3 2V4a1 1 0 0 1 1-1z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg> 03_billing.png</div>
         </div>
-        <p>A straightforward, keyboard-first billing screen for general and FMCG products — no batch/expiry entry required.</p>
+        <p>A straightforward, keyboard-first billing screen — with batch/expiry entry appearing automatically once the FMCG Engine is switched on.</p>
         <ul class="doc-list">
           <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> Customer field defaults to "Cash / Walk-in", with a quick "+" to add a new customer inline; optional mobile number, walk-in name, address and auto-detected State</li>
           <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> Auto-generated Invoice No. (e.g. INV/JUL/26/00528) and live date &amp; time</li>
-          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> Product search auto-fills Sale Price, GST% and stock; an optional EXP (MM/YYYY) / Serial field covers products that need a date or serial reference</li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> Keyboard-driven entry — <span class="kbd">Enter</span> moves Customer→Product→Qty and adds the item, with a live Net Price preview (Sale − Discount + GST) as you type</li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> Product search auto-fills Sale Price, GST% and stock; an optional EXP (MM/YYYY) / Serial field covers products that need a date or serial reference — with the FMCG Engine on, this becomes full Batch No. / Expiry / FEFO tracking</li>
           <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> Per-item Disc % (or ₹) plus an overall Invoice Discount (0 or 10% preset, or custom)</li>
           <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> Live Bill Summary: Total Items, Sub Total, Discount, Taxable Amount, CGST, SGST, Grand Total, Round Off, Payable Amount</li>
           <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> Selected Item Details panel: Selling Price, GST%, Stock Available for the highlighted cart line</li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> Multi Unit billing — bill in one unit (e.g. Box) while stock tracks in another (e.g. Pcs)</li>
           <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> Quick Tools: Price Check, Stock Check, Hold Invoice, Recent Invoices</li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> Import past sales from Excel — backfills invoice history for reporting without touching current stock</li>
         </ul>
         <h3>Keyboard shortcuts on the Billing screen</h3>
         <div class="table-wrap">
@@ -782,6 +1314,17 @@
         </div>
       </section>
 
+      <section id="gf-quotations">
+        <h2>Quotations &amp; Orders</h2>
+        <p>Quote a price or note down an order without touching stock — nothing is deducted from inventory until it's confirmed into a real invoice.</p>
+        <ul class="doc-list">
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> Quotations don't touch stock until they're confirmed</li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> One-click convert a quotation or order into a real invoice</li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> Print or export as PDF at either the quotation or the confirmed-invoice stage</li>
+        </ul>
+        <p>Start a new one from the Dashboard's Quick Actions panel ("New Quotation" or "New Order").</p>
+      </section>
+
       <section id="gf-purchase">
         <h2>Purchase (Stock In)</h2>
         <div class="doc-shot">
@@ -792,6 +1335,7 @@
         <ul class="doc-list">
           <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> Supplier selection (or "Cash / Unknown"), with New Purchase Bill, Add Product and Import from Excel actions</li>
           <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> Per-item entry: Qty, Cost, GST%, Profit % — Sell price, Disc% and MRP are auto-calculated from these</li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> A live "Last Purchase Price" hint appears above the Cost field, so a price change is obvious as you type</li>
           <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> "Available stock" indicator for the selected product before adding</li>
           <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> A floating GST Calculator button is one click away while entering a purchase</li>
           <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> Line table: Product, MRP, Qty, Cost, GST%, Disc%, Net Cost, Sell, Amount</li>
@@ -811,6 +1355,7 @@
           <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> Search across name, category, brand or HSN code</li>
           <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> Damaged Stock is auto-updated from customer Replacement Credit Notes — it's a read-only column, not manually edited</li>
           <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> "+ Price List" button to generate a customer-facing price list</li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> With the FMCG Engine on: batch numbers, expiry dates, FEFO (First-Expiry-First-Out) allocation, and a dedicated Expired-stock list</li>
         </ul>
       </section>
 
@@ -853,7 +1398,7 @@
         <ul class="doc-list">
           <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> Insight panels: Best Payment Frequency (most regular payers), Most Invoices (highest volume buyers), Star Customers (most reliable, with a payment ratio %)</li>
           <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> Customer Ledger table: Customer, Phone, Invoices, Balance, Status</li>
-          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> "Send Reminder" button to message customers with outstanding balances directly from the ledger</li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> "Send Reminder" button to message customers with outstanding balances directly from the ledger, using an editable reminder template and your UPI ID</li>
           <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> Search by customer name or phone number</li>
         </ul>
       </section>
@@ -881,6 +1426,7 @@
         <p>Six report types in one screen, each with its own date filter and export.</p>
         <ul class="doc-list">
           <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> Sales Report, Purchase Report, Stock/FIFO Report, GST Report, Credit Note Report, Debit Note Report</li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> Advanced Sales &amp; Advanced Purchase Reports — customisable columns, primary and item-level filters, live search, and Summarize-by-group</li>
           <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> From/To date filter with Apply Filter and Clear on every tab</li>
           <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> Summary cards — on Sales Report: Invoices, Subtotal, Total Discount, Total Taxable, Total GST, Grand Total</li>
           <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> Detailed invoice-wise table beneath the summary cards, searchable by invoice or customer</li>
@@ -941,6 +1487,12 @@
         <h3>Business</h3>
         <ul class="doc-list">
           <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> Business State — used to determine CGST/SGST vs. IGST during billing</li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> Business &amp; brand logos, QR code, bank details, invoice terms and invoice numbering</li>
+        </ul>
+        <h3>Invoice templates</h3>
+        <ul class="doc-list">
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> 7 General-mode templates plus 2 more that appear when the FMCG Engine is on — 9 in total</li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> Colour themes on every template, including an Auto option that matches your uploaded logo</li>
         </ul>
         <div class="callout">The FMCG Engine toggle is what lets this single install serve both a plain general-retail shop and an FMCG-focused one — switch it on to expose FMCG-specific billing behaviour without installing separate software.</div>
       </section>
@@ -960,10 +1512,223 @@
         </ul>
       </section>
 
+      <section id="gf-tools">
+        <h2>Tools</h2>
+        <p>A floating calculator and an AI guide chat, both one click away from any screen.</p>
+        <ul class="doc-list">
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> Floating Business Calculator — GST (Add/Remove), Profit &amp; Loss, Simple/Compound Interest, and a Profit % Finder</li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> Draggable, frameless floating window; toggle with <span class="kbd">Ctrl+G</span> from anywhere in Automate</li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <b>Ask AI</b> guide chat for free-form "how do I…" questions, in English, Hindi or Bengali</li>
+        </ul>
+      </section>
+
+      <section id="gf-multi-company">
+        <h2>Multi-Company</h2>
+        <p>Run more than one business — or more than one branch — from a single install, each with its own fully isolated database.</p>
+        <ul class="doc-list">
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> Switch between companies from the sidebar — each keeps its own invoices, stock, customers and reports</li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> New companies are provisioned by us via your license — it's not a self-service signup</li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> "Refresh Companies" pulls in license changes (e.g. a newly added company) without needing to reactivate</li>
+        </ul>
+      </section>
+
+      <section id="gf-salesman">
+        <h2>Salesman</h2>
+        <span class="badge-live" style="background:var(--indigo-50);color:var(--indigo-600);margin-bottom:14px;display:inline-block;">Licensed add-on</span>
+        <p>Give field salesmen their own login, and let their orders and collections sync straight back into Automate.</p>
+        <ul class="doc-list">
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> Field salesman logins, created and managed from the desktop app</li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> Orders and payments they take in the field sync in from a companion mobile app</li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> An automatic WhatsApp acknowledgement is sent whenever a salesman collects a payment</li>
+        </ul>
+      </section>
+
+      <section id="gf-remote-support">
+        <h2>Remote Support</h2>
+        <p>Let our support team see and control your Automate window directly, only when you allow it.</p>
+        <ul class="doc-list">
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> A short session code plus an explicit Allow/Deny prompt starts every session</li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> Support can see and click only inside Automate's own window — not the rest of your desktop</li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> Disconnect instantly at any time from your side</li>
+        </ul>
+      </section>
+
+      <section id="gf-guide">
+        <h2>In-App Guide</h2>
+        <p>A built-in, searchable guide covers every module above — you don't need this website open while you work.</p>
+        <ul class="doc-list">
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> Step-by-step walkthroughs for every module, opened from the Dashboard's Guide icon</li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> Full English, Hindi and Bengali translations, with in-guide search</li>
+        </ul>
+      </section>
+
     </div>
   </div>
   </div>
   <!-- ===== /General & FMCG Billing documentation tab ===== -->
+  <!-- ===== Healthcare Billing documentation tab ===== -->
+  <div class="tab-panel" data-panel="healthcare">
+  <div class="docs-wrap">
+
+    <aside class="docs-side">
+      <input type="text" class="docs-search" placeholder="Search documentation..." aria-label="Search this documentation">
+      <nav class="docs-nav">
+        <div class="docs-group-label">Overview</div>
+        <a href="#hc-overview">About this edition</a>
+        <a href="#hc-install">Getting the software</a>
+
+        <div class="docs-group-label">Lenses &amp; serial numbers</div>
+        <a href="#hc-scanning">Scanning lens boxes</a>
+        <a href="#hc-purchase">Purchase by scanning</a>
+        <a href="#hc-tracking">Tracking a lens</a>
+
+        <div class="docs-group-label">Doctors &amp; hospitals</div>
+        <a href="#hc-challan">Issuing stock</a>
+        <a href="#hc-hospital-stock">Doctor / Hospital Stock</a>
+
+        <div class="docs-group-label">Billing &amp; invoices</div>
+        <a href="#hc-billing">Billing</a>
+        <a href="#hc-invoice">Serial-number invoice</a>
+
+        <div class="docs-group-label">Everything else</div>
+        <a href="#hc-shared">Shared features</a>
+      </nav>
+    </aside>
+
+    <div class="docs-content">
+
+      <section id="hc-overview">
+        <h2>About this edition — Healthcare Billing</h2>
+        <p>Healthcare Billing is Windows desktop software for businesses that supply doctors and hospitals: eye-lens (IOL) distributors, surgical and medical-device suppliers. It has the billing, GST, purchase, stock and credit tools of General &amp; FMCG Billing, and adds lens-box scanning, serial-number tracking and stock held by doctors and hospitals.</p>
+        <ul class="doc-list">
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span>Scan a lens box once: model, power, lot, serial number and expiry are read from its code</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span>See which doctor or hospital holds each lens, then bill what was used and take back the rest</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span>Print a tax invoice that lists every serial number, lot and expiry date</span></li>
+        </ul>
+        <div class="callout">This is billing and stock software for healthcare suppliers. It does not manage patients, appointments or hospital wards. For a pharmacy counter, choose Medicine Billing.</div>
+      </section>
+
+      <section id="hc-install">
+        <h2>Getting the software</h2>
+        <p>The installer will be on the <a href="download.html#healthcare-billing">Download page</a> soon. Until then, contact us to get started. The licence is a one-time fee of &#8377;6,000.</p>
+        <ol>
+          <li>Call or WhatsApp <a href="tel:+919748552374">+91 97485 52374</a> and tell us what you supply.</li>
+          <li>Get the Windows setup file and your licence.</li>
+          <li>Run the setup file and choose the folder where your data will be kept.</li>
+          <li>Activate the licence, enter your business details and add your products.</li>
+        </ol>
+      </section>
+
+      <section id="hc-scanning">
+        <h2>Scanning lens boxes</h2>
+        <p>Scan the code printed on an intraocular-lens box and the software reads what is on it:</p>
+        <div class="table-wrap">
+          <table class="compare text">
+            <thead><tr><th>Code on the box</th><th>What is read</th></tr></thead>
+            <tbody>
+              <tr><td>GS1 medical-device barcode</td><td>GTIN, model, lot, serial number, manufacturing date and expiry, where the maker includes them. These codes rarely carry the power.</td></tr>
+              <tr><td>Labelled text</td><td>Model, power, lot, serial number and dates</td></tr>
+              <tr><td>Plain QR text</td><td>Model, power, lot, serial number, manufacturing date and expiry, in the maker's order</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <ul class="doc-list">
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span><b>Scanner gun:</b> any USB or Bluetooth scanner. The scan is recognised wherever the cursor is on the page.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span><b>Camera:</b> a laptop webcam or USB camera reads QR codes and barcodes.</span></li>
+        </ul>
+        <div class="callout">The same box is never taken twice. Purchase refuses a lens that is already entered, and Billing refuses one that has been sold, and each tells you where that box is.</div>
+      </section>
+
+      <section id="hc-purchase">
+        <h2>Purchase by scanning</h2>
+        <ol>
+          <li>Open <b>Purchase</b> and start a new purchase bill. Choose the supplier.</li>
+          <li>Scan each lens box. A lens product with the same model and power is chosen by itself.</li>
+          <li>Each lens gets its own line with lot, serial number, power, manufacturing date and expiry.</li>
+          <li>For other goods, choose the product first. Every scan then adds one piece.</li>
+          <li>Save. Stock goes up, and each lens is kept with its own details.</li>
+        </ol>
+      </section>
+
+      <section id="hc-tracking">
+        <h2>Finding where a lens is</h2>
+        <ul class="doc-list">
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span><b>Dashboard search:</b> scan a box or type a serial number to see whether it is in the shop, with a doctor or hospital, or sold, and on which bill.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span><b>Inventory → Scanned Details:</b> every scanned lens with power, model, lot, serial number, manufacturing date and expiry, the purchase bill it came in on and where it is now.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span><b>Stock Adjustment:</b> correct stock with a reason, such as damaged, expired or physical count. Every change is kept in the history.</span></li>
+        </ul>
+      </section>
+
+      <section id="hc-challan">
+        <h2>Issuing stock to a doctor or hospital</h2>
+        <ol>
+          <li>Open <b>Delivery Challan</b> and choose the doctor or hospital.</li>
+          <li>Scan or add the lenses you are sending.</li>
+          <li>Tick <b>Issue to Doctor / Hospital (consignment)</b>.</li>
+          <li>Save and print the challan. The stock leaves your shop stock and is kept against that doctor or hospital.</li>
+        </ol>
+      </section>
+
+      <section id="hc-hospital-stock">
+        <h2>Doctor / Hospital Stock</h2>
+        <p>Open it from <b>Inventory → Doctor Stock</b> or from the More menu on the billing screen. It lists who holds what, with each serial number.</p>
+        <div class="table-wrap">
+          <table class="compare text">
+            <thead><tr><th>View</th><th>What it shows</th></tr></thead>
+            <tbody>
+              <tr><td>With Doctors / Hospitals</td><td>Everything issued and not yet billed or returned</td></tr>
+              <tr><td>Billed / Returned</td><td>What has been closed, and on which invoice</td></tr>
+              <tr><td>All Lens Serial Nos.</td><td>Every serial number and where it is</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <ul class="doc-list">
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span><b>Bill Selected:</b> tick the lenses that were used and a bill opens with them already on it. The stock is counted once, not twice.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span><b>Return Selected:</b> puts unused lenses back into your shop stock.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span><b>Delivery Challan Report:</b> challans for each customer, with the quantity still with doctors and hospitals.</span></li>
+        </ul>
+      </section>
+
+      <section id="hc-billing">
+        <h2>Billing</h2>
+        <ul class="doc-list">
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span><b>Two screens to choose from:</b> the classic billing page, or a step-by-step page built around scanning. Change it in Settings → General → Billing Layout.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span><b>Scan to bill:</b> the lens is added with its batch and serial number.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span><b>Batches and expiry:</b> with the FMCG engine on, the batch that expires first is used first.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span><b>Payment:</b> Cash, UPI, Card or Credit. Credit goes to the customer's account.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span><b>Send:</b> print the invoice, or save and send it on WhatsApp with <span class="kbd">Ctrl+W</span>.</span></li>
+        </ul>
+      </section>
+
+      <section id="hc-invoice">
+        <h2>The serial-number tax invoice</h2>
+        <p>Choose <b>A4 Tax Invoice (Serial)</b> in the PDF settings. The same product at the same price is one line with its total quantity, and every piece is listed under it with its serial number, lot, manufacturing date and expiry.</p>
+        <ul class="doc-list">
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span>GST is shown by rate, with round-off and the amount in words.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span>Up to 20 items fit on one page. Longer bills carry on to the next page.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span>A letterhead with your drug licence numbers can be switched on for your company. Ask us to turn it on.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span>A4 Classic, A4 Trend and other layouts are also available.</span></li>
+        </ul>
+      </section>
+
+      <section id="hc-shared">
+        <h2>Features shared with General &amp; FMCG Billing</h2>
+        <p>These work the same way as in General &amp; FMCG Billing. See the <a href="#gf-overview">General &amp; FMCG documentation</a> for the steps.</p>
+        <ul class="doc-list">
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span>Quotations and orders, credit notes and debit notes</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span>Customer and supplier ledgers, credit chat, payments in and out, and payment reminders</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span>Sales, purchase, stock, GST and profit reports, with PDF and Excel export</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span>E-way bill JSON file for the government portal</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span>Staff logins with permissions for each page</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span>More than one company, the Salesman add-on and Remote Support</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg> <span>Backup and restore, the in-app guide and Ask AI</span></li>
+        </ul>
+      </section>
+
+    </div>
+  </div>
+  </div>
+  <!-- ===== /Healthcare Billing documentation tab ===== -->
   </div>
 </section>
 
@@ -975,13 +1740,14 @@
           <span class="brand-mark"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M4 4h16v4H4V4zm0 6h16v10H4V10zm3 3h4v2H7v-2z" fill="currentColor"/></svg></span>
           Automate Billing
         </div>
-        <p>Invoicing, GST and inventory automation for general, FMCG and pharmacy businesses.</p>
+        <p>Invoicing, GST and inventory automation for general, FMCG, pharmacy and healthcare supply businesses.</p>
       </div>
       <div class="footer-col">
         <h4>Product</h4>
         <ul>
           <li><a href="features.html">Features</a></li>
           <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="web-software.html">Web software</a></li>
           <li><a href="download.html">Download</a></li>
           <li><a href="features.html#compare">Compare editions</a></li>
         </ul>
@@ -990,6 +1756,7 @@
         <h4>Resources</h4>
         <ul>
           <li><a href="docs.html">Documentation</a></li>
+          <li><a href="feature-sheet.html">Feature Sheet</a></li>
           <li><a href="docs.html#faq">FAQ</a></li>
           <li><a href="docs.html#support">Support</a></li>
         </ul>
@@ -1015,18 +1782,24 @@
 
 <script src="js/main.js"></script>
 <script>
-  // Deep-link support: a link like docs.html#med-billing or docs.html#gf-billing
-  // should switch to the matching tab (its content is hidden behind a tab-panel
-  // by default) before jumping to the target section.
+  // Deep-link support: a link like docs.html#med-billing or #web-billing should
+  // switch to the matching tab (its content is hidden behind a tab-panel by
+  // default) before jumping to the target section. Runs on load, and again when
+  // a link inside the page points into another tab.
   document.addEventListener('DOMContentLoaded', () => {
-    const hash = window.location.hash;
-    const tabForPrefix = { '#med-': 'medicine', '#gf-': 'general-fmcg' };
-    const prefix = Object.keys(tabForPrefix).find(p => hash && hash.startsWith(p));
-    if (prefix) {
-      document.querySelector(`.tab-btn[data-tab="${tabForPrefix[prefix]}"]`)?.click();
-      const target = document.querySelector(hash);
+    const tabForPrefix = { '#web-': 'web', '#med-': 'medicine', '#gf-': 'general-fmcg', '#hc-': 'healthcare' };
+    const openFromHash = () => {
+      const hash = window.location.hash;
+      if (!hash) return;
+      const prefix = Object.keys(tabForPrefix).find(p => hash.startsWith(p));
+      const btn = document.querySelector(`.tab-btn[data-tab="${prefix ? tabForPrefix[prefix] : 'general'}"]`);
+      if (!btn || btn.classList.contains('active')) return;
+      btn.click();
+      const target = document.getElementById(hash.slice(1));
       if (target) setTimeout(() => target.scrollIntoView({ behavior: 'smooth', block: 'start' }), 50);
-    }
+    };
+    openFromHash();
+    window.addEventListener('hashchange', openFromHash);
   });
 </script>
 </body>

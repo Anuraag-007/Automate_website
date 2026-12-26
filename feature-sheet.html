@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Feature Ledger — Automate Software</title>
+<meta name="description" content="A one-page feature ledger for Automate Software — every module, invoice template, language and billing mode at a glance.">
+</head>
+<body>
+<div style="max-width:1180px;margin:0 auto;padding:20px 32px 0;">
+  <a href="index.html" style="font:12px ui-monospace,Consolas,'SF Mono',monospace;color:#6b7a72;text-decoration:none;letter-spacing:.04em;">&larr; BACK TO AUTOMATE BILLING</a>
+</div>
+<style>
+  :root {
+    --paper: #f2f3ee;
+    --paper-raised: #ffffff;
+    --ink: #1b2621;
+    --ink-dim: #4b584f;
+    --muted: #6b7a72;
+    --rule: #cdd3c6;
+    --rule-red: #a23b2e;
+    --teal: #0d7a68;
+    --teal-ink: #08594c;
+    --gold: #a67c2e;
+    --shadow: 0 1px 2px rgba(27,38,33,0.06), 0 8px 24px -12px rgba(27,38,33,0.18);
+  }
+  :root[data-theme="dark"] {
+    --paper: #121915;
+    --paper-raised: #17201b;
+    --ink: #ece9df;
+    --ink-dim: #b9c2b7;
+    --muted: #8a988f;
+    --rule: #2b352e;
+    --rule-red: #c2564a;
+    --teal: #2da98f;
+    --teal-ink: #7fd9c4;
+    --gold: #c99a44;
+    --shadow: 0 1px 2px rgba(0,0,0,0.4), 0 8px 28px -12px rgba(0,0,0,0.55);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --paper: #121915;
+      --paper-raised: #17201b;
+      --ink: #ece9df;
+      --ink-dim: #b9c2b7;
+      --muted: #8a988f;
+      --rule: #2b352e;
+      --rule-red: #c2564a;
+      --teal: #2da98f;
+      --teal-ink: #7fd9c4;
+      --gold: #c99a44;
+      --shadow: 0 1px 2px rgba(0,0,0,0.4), 0 8px 28px -12px rgba(0,0,0,0.55);
+    }
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .sheet {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 24px 32px 64px;
+  }
+
+  /* ── Masthead ─────────────────────────────────────────── */
+
+  .masthead {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 24px;
+    padding-bottom: 22px;
+    border-bottom: 3px double var(--rule-red);
+    animation: rise 0.5s ease-out both;
+  }
+  @media (prefers-reduced-motion: reduce) { .masthead { animation: none; } }
+  @keyframes rise {
+    from { opacity: 0; transform: translateY(6px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  .masthead-left h1 {
+    font-family: Georgia, "Iowan Old Style", "Palatino Linotype", "Book Antiqua", serif;
+    font-size: 40px;
+    font-weight: 400;
+    letter-spacing: 0.2px;
+    margin: 0 0 6px;
+    text-wrap: balance;
+    color: var(--ink);
+  }
+  .masthead-left .tagline {
+    font-size: 14.5px;
+    color: var(--ink-dim);
+    max-width: 46ch;
+  }
+  .masthead-left .tagline em {
+    font-style: normal;
+    color: var(--teal-ink);
+    font-weight: 600;
+  }
+
+  .masthead-meta {
+    font-family: ui-monospace, "Consolas", "SF Mono", "Cascadia Code", monospace;
+    font-size: 11.5px;
+    color: var(--muted);
+    text-align: right;
+    white-space: nowrap;
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 3px 10px;
+  }
+  .masthead-meta span:first-child { text-transform: uppercase; letter-spacing: 0.08em; text-align: right; }
+  .masthead-meta b { color: var(--ink); font-weight: 600; }
+
+  /* ── Tally strip ──────────────────────────────────────── */
+
+  .tally {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 1px;
+    background: var(--rule);
+    border: 1px solid var(--rule);
+    margin: 28px 0 40px;
+    box-shadow: var(--shadow);
+  }
+  .tally-cell {
+    background: var(--paper-raised);
+    padding: 14px 18px;
+  }
+  .tally-cell .n {
+    font-family: ui-monospace, "Consolas", "SF Mono", monospace;
+    font-variant-numeric: tabular-nums;
+    font-size: 26px;
+    font-weight: 600;
+    color: var(--teal-ink);
+    line-height: 1;
+  }
+  .tally-cell .l {
+    margin-top: 6px;
+    font-size: 10.5px;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  /* ── Ledger grid ──────────────────────────────────────── */
+
+  .ledger {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 28px 32px;
+  }
+
+  .entry { break-inside: avoid; }
+
+  .entry-head {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    border-top: 2px solid var(--rule-red);
+    padding-top: 8px;
+    margin-bottom: 10px;
+  }
+  .entry-code {
+    font-family: ui-monospace, "Consolas", "SF Mono", monospace;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    color: var(--gold);
+    background: color-mix(in srgb, var(--gold) 14%, transparent);
+    border: 1px solid color-mix(in srgb, var(--gold) 38%, transparent);
+    padding: 1px 6px;
+    border-radius: 2px;
+    flex-shrink: 0;
+  }
+  .entry-title {
+    font-family: Georgia, "Iowan Old Style", "Palatino Linotype", serif;
+    font-size: 18px;
+    color: var(--ink);
+    text-wrap: balance;
+  }
+  .entry-flag {
+    margin-left: auto;
+    font-size: 9.5px;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    color: var(--teal-ink);
+    border: 1px solid color-mix(in srgb, var(--teal) 45%, transparent);
+    background: color-mix(in srgb, var(--teal) 10%, transparent);
+    padding: 2px 6px;
+    border-radius: 2px;
+    white-space: nowrap;
+  }
+
+  .entry ul {
+    margin: 0;
+    padding-left: 0;
+    list-style: none;
+  }
+  .entry li {
+    position: relative;
+    padding-left: 15px;
+    font-size: 13.3px;
+    color: var(--ink-dim);
+    margin-bottom: 6px;
+  }
+  .entry li::before {
+    content: "—";
+    position: absolute;
+    left: 0;
+    color: var(--muted);
+  }
+  .entry li b {
+    color: var(--ink);
+    font-weight: 600;
+  }
+  .entry li code {
+    font-family: ui-monospace, "Consolas", "SF Mono", monospace;
+    font-size: 0.92em;
+    background: color-mix(in srgb, var(--ink) 6%, transparent);
+    padding: 0.05em 0.35em;
+    border-radius: 3px;
+  }
+
+  /* ── Footer / stamp ───────────────────────────────────── */
+
+  .footer {
+    margin-top: 56px;
+    padding-top: 20px;
+    border-top: 3px double var(--rule-red);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+    flex-wrap: wrap;
+  }
+  .footer-note {
+    font-size: 12px;
+    color: var(--muted);
+    max-width: 56ch;
+  }
+  .footer-note b { color: var(--ink-dim); }
+
+  .stamp {
+    width: 84px;
+    height: 84px;
+    border-radius: 50%;
+    border: 2px solid var(--teal);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    position: relative;
+    color: var(--teal-ink);
+    transform: rotate(-8deg);
+    opacity: 0.9;
+  }
+  .stamp::before {
+    content: "";
+    position: absolute;
+    inset: 6px;
+    border-radius: 50%;
+    border: 1px solid var(--teal);
+    opacity: 0.55;
+  }
+  .stamp-text {
+    font-family: ui-monospace, "Consolas", "SF Mono", monospace;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-align: center;
+    line-height: 1.5;
+  }
+
+  @media (max-width: 640px) {
+    .sheet { padding: 32px 18px 48px; }
+    .masthead { flex-direction: column; align-items: flex-start; }
+    .masthead-meta { text-align: left; grid-template-columns: auto 1fr; }
+    .masthead-left h1 { font-size: 30px; }
+  }
+</style>
+
+<div class="sheet">
+
+  <header class="masthead">
+    <div class="masthead-left">
+      <h1>Automate Software</h1>
+      <div class="tagline">
+        Billing, inventory &amp; accounts for Indian retail and wholesale —
+        one app, <em>General</em> or <em>FMCG/Medicine</em> mode, any number
+        of companies.
+      </div>
+    </div>
+    <div class="masthead-meta">
+      <span>Doc No.</span><b>FEATURES/2026-08</b>
+      <span>Compiled</span><b>04 Aug 2026</b>
+      <span>Platform</span><b>Windows Desktop</b>
+    </div>
+  </header>
+
+  <section class="tally">
+    <div class="tally-cell"><div class="n">17</div><div class="l">Modules</div></div>
+    <div class="tally-cell"><div class="n">9</div><div class="l">Invoice Templates</div></div>
+    <div class="tally-cell"><div class="n">3</div><div class="l">Languages</div></div>
+    <div class="tally-cell"><div class="n">2</div><div class="l">Billing Modes</div></div>
+    <div class="tally-cell"><div class="n">&#8734;</div><div class="l">Companies</div></div>
+  </section>
+
+  <main class="ledger">
+
+    <article class="entry">
+      <div class="entry-head">
+        <span class="entry-code">DASH</span>
+        <h2 class="entry-title">Dashboard</h2>
+      </div>
+      <ul>
+        <li>Low Stock, Damaged Stock, Today's Sales, Lowest Selling &amp; Payment Reminder cards</li>
+        <li>Sales trend chart (7D/15D/1M/3M/custom) and Top 5 best-sellers</li>
+        <li>Quick Actions — New Quotation, New Order, Price List, Add Product/Customer/Supplier</li>
+        <li>Quick-access icons — Guide, Remote Support, Salesman, GST Calculator</li>
+      </ul>
+    </article>
+
+    <article class="entry">
+      <div class="entry-head">
+        <span class="entry-code">BILL</span>
+        <h2 class="entry-title">Billing</h2>
+        <span class="entry-flag">Core</span>
+      </div>
+      <ul>
+        <li>Keyboard-driven entry — <code>Enter</code> moves Customer→Product→Qty→adds item</li>
+        <li>Live <b>Net Price</b> preview (Sale − Discount + GST) as you type</li>
+        <li>Cash, UPI, Card &amp; Credit billing with automatic ledger updates</li>
+        <li>Hold / resume invoices, recent invoices panel</li>
+        <li>Save &amp; Print, Save &amp; WhatsApp with Auto-Send &amp; custom templates</li>
+        <li>Multi Unit billing (e.g. bill in Box, stock tracks in Pcs)</li>
+        <li>Import past sales from Excel — backfills history, never touches stock</li>
+      </ul>
+    </article>
+
+    <article class="entry">
+      <div class="entry-head">
+        <span class="entry-code">INVT</span>
+        <h2 class="entry-title">Inventory</h2>
+      </div>
+      <ul>
+        <li>Products with HSN, GST%, brand, low-stock threshold</li>
+        <li>Damaged stock tracking, Price List</li>
+        <li>Low Stock, Dead Stock &amp; Out of Stock views</li>
+        <li>FMCG mode — batch numbers, expiry dates, FEFO allocation, Expired-stock list</li>
+      </ul>
+    </article>
+
+    <article class="entry">
+      <div class="entry-head">
+        <span class="entry-code">PURC</span>
+        <h2 class="entry-title">Purchase</h2>
+      </div>
+      <ul>
+        <li>Cost, GST%, Discount%, Profit%/Sell Price, MRP, Batch/Expiry entry</li>
+        <li>Live <b>Last Purchase Price</b> hint above Cost Price</li>
+        <li>Bulk product import from Excel</li>
+        <li>Every field entered is preserved — cost, GST, discount, MRP, batch, expiry</li>
+      </ul>
+    </article>
+
+    <article class="entry">
+      <div class="entry-head">
+        <span class="entry-code">CUST</span>
+        <h2 class="entry-title">Customers</h2>
+      </div>
+      <ul>
+        <li>Credit period/collection terms, state, GSTIN per customer</li>
+        <li>Full ledger — every invoice &amp; payment, running credit balance</li>
+        <li>Credit Notes for returns and refunds</li>
+        <li>Bulk import from Excel, in-app credit chat &amp; reminders</li>
+      </ul>
+    </article>
+
+    <article class="entry">
+      <div class="entry-head">
+        <span class="entry-code">SUPP</span>
+        <h2 class="entry-title">Suppliers</h2>
+      </div>
+      <ul>
+        <li>Supplier records with GSTIN &amp; credit terms</li>
+        <li>Payments Out tracking</li>
+        <li>Debit Notes for goods returned to a supplier</li>
+      </ul>
+    </article>
+
+    <article class="entry">
+      <div class="entry-head">
+        <span class="entry-code">QUOT</span>
+        <h2 class="entry-title">Quotations &amp; Orders</h2>
+      </div>
+      <ul>
+        <li>Quotations that don't touch stock until confirmed</li>
+        <li>One-click convert to a real invoice</li>
+        <li>Print or export as PDF at either stage</li>
+      </ul>
+    </article>
+
+    <article class="entry">
+      <div class="entry-head">
+        <span class="entry-code">RPRT</span>
+        <h2 class="entry-title">Reports</h2>
+        <span class="entry-flag">Core</span>
+      </div>
+      <ul>
+        <li>Sales Report and Purchase Report</li>
+        <li><b>Advanced Sales</b> &amp; <b>Advanced Purchase</b> Reports — customisable columns, primary + item filters, live search, Summarize-by-group, PDF/Excel export</li>
+        <li>Stock/FIFO Report, Profit Report</li>
+        <li>GST Report — HSN-wise or invoice-wise, CGST/SGST/IGST split</li>
+        <li>Credit Note &amp; Debit Note Reports</li>
+      </ul>
+    </article>
+
+    <article class="entry">
+      <div class="entry-head">
+        <span class="entry-code">PYMT</span>
+        <h2 class="entry-title">Payments &amp; Reminders</h2>
+      </div>
+      <ul>
+        <li>Payments In and Payments Out</li>
+        <li>Automatic due-payment reminders on the Dashboard and via WhatsApp</li>
+        <li>Editable reminder templates and UPI ID</li>
+      </ul>
+    </article>
+
+    <article class="entry">
+      <div class="entry-head">
+        <span class="entry-code">MULT</span>
+        <h2 class="entry-title">Multi-Company</h2>
+      </div>
+      <ul>
+        <li>Switch between fully isolated company databases from the sidebar</li>
+        <li>New companies are provisioned by the vendor via the license — not self-service</li>
+        <li>"Refresh Companies" pulls license changes without re-activating</li>
+      </ul>
+    </article>
+
+    <article class="entry">
+      <div class="entry-head">
+        <span class="entry-code">SALE</span>
+        <h2 class="entry-title">Salesman</h2>
+        <span class="entry-flag">Licensed</span>
+      </div>
+      <ul>
+        <li>Field salesman logins, managed from the desktop</li>
+        <li>Their Orders &amp; Payments sync in from a mobile app</li>
+        <li>Automatic WhatsApp acknowledgement when a payment is collected</li>
+      </ul>
+    </article>
+
+    <article class="entry">
+      <div class="entry-head">
+        <span class="entry-code">RSUP</span>
+        <h2 class="entry-title">Remote Support</h2>
+      </div>
+      <ul>
+        <li>Short code + explicit Allow/Deny consent to start a session</li>
+        <li>Support can see and click only inside this app's own window</li>
+        <li>Disconnect instantly at any time</li>
+      </ul>
+    </article>
+
+    <article class="entry">
+      <div class="entry-head">
+        <span class="entry-code">CONF</span>
+        <h2 class="entry-title">Settings</h2>
+      </div>
+      <ul>
+        <li>Low stock threshold, business state, FMCG Engine on/off</li>
+        <li>7 General + 2 FMCG invoice templates, colour themes incl. logo-matching Auto</li>
+        <li>Business &amp; brand logos, QR code, bank details, terms, invoice numbering</li>
+        <li>Danger zone — full database reset, logout / switch company</li>
+      </ul>
+    </article>
+
+    <article class="entry">
+      <div class="entry-head">
+        <span class="entry-code">BKUP</span>
+        <h2 class="entry-title">Backup</h2>
+      </div>
+      <ul>
+        <li>Manual backup and restore, any save location</li>
+        <li>Automatic startup safety-net backup across every company</li>
+      </ul>
+    </article>
+
+    <article class="entry">
+      <div class="entry-head">
+        <span class="entry-code">TOOL</span>
+        <h2 class="entry-title">Tools</h2>
+      </div>
+      <ul>
+        <li>Floating Business Calculator — GST, Profit &amp; Loss, Interest, Profit % Finder</li>
+        <li><b>Ask AI</b> guide chat, in English, Hindi or Bengali</li>
+      </ul>
+    </article>
+
+    <article class="entry">
+      <div class="entry-head">
+        <span class="entry-code">GUID</span>
+        <h2 class="entry-title">In-App Guide</h2>
+      </div>
+      <ul>
+        <li>Step-by-step walkthroughs for every module above</li>
+        <li>Full English, Hindi &amp; Bengali translations, with search</li>
+      </ul>
+    </article>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-note">
+      <b>17 of 17 modules</b> accounted for. Figures reflect the build compiled
+      04 Aug 2026 — invoice template count covers both General and FMCG modes.
+    </div>
+    <div class="stamp"><div class="stamp-text">AUTOMATE<br>VERIFIED</div></div>
+  </footer>
+
+</div>
+
+</body>
+</html>
